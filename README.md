@@ -309,6 +309,7 @@ Let agents read and act on the web like a person.
 - **[browsentic](https://github.com/imshaikot/browsentic)** `★ 294` · Agentic browser harness with an AI side panel inside your own logged-in browser.
 - **[better-use](https://github.com/repomirrorhq/better-use)** `★ 43` · Autonomously maintained TypeScript port of browser-use for agents that complete web tasks.
 - **[web-browser](https://github.com/noahshinn/web-browser)** `★ 35` · Tool that automates web search, page traversal and information extraction on unstructured pages.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** · Desktop agent workspace with a built-in browser for researching pages and working with web forms inside a task.
 
 ### Browser control for agents
 
